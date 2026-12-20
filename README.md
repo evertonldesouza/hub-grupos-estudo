@@ -47,6 +47,8 @@ API e interface web para uma comunidade de aprendizagem em que pessoas criam tri
 | Documento | Conteúdo |
 | --- | --- |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Definition of done, fluxo de desenvolvimento e regra de atualização da documentação |
+| [AGENTS.md](AGENTS.md) | Contexto do projeto e fluxo Superpowers para agentes |
+| [docs/SUPERPOWERS.md](docs/SUPERPOWERS.md) | Instalação do Superpowers e adaptação ao Hub |
 | [SECURITY.md](SECURITY.md) | Controles de segurança atuais, checklist de produção e reporte de vulnerabilidades |
 | [docs/TESTING.md](docs/TESTING.md) | Pirâmide de testes, execução local e como adicionar cenários |
 | [docs/NOTIFICATIONS.md](docs/NOTIFICATIONS.md) | Eventos, contrato da API e comportamento da central de notificações |

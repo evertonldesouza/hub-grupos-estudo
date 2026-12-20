@@ -14,7 +14,8 @@ Use esta seção durante o desenvolvimento. Mova os itens para uma versão no mo
 - central de notificações na interface web;
 - health checks de liveness/readiness e logs HTTP estruturados com correlation ID;
 - imagem de runtime e Compose endurecidos para execução sem privilégios;
-- atualização periódica do badge de notificações enquanto a sessão está ativa.
+- atualização periódica do badge de notificações enquanto a sessão está ativa;
+- integração de projeto com o fluxo Superpowers por meio de `AGENTS.md` e documentação de instalação/adaptação.
 
 ### Changed
 

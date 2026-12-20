@@ -68,6 +68,7 @@ docker compose down
 
 - Nomeie o teste descrevendo comportamento, por exemplo `LoginAsync_DeveRecusarSenhaInvalida`.
 - Use Arrange, Act e Assert, mantendo cada teste focado em uma regra.
+- No ciclo TDD, observe primeiro o teste falhar, implemente o mínimo para fazê-lo passar e só então refatore.
 - Cubra pelo menos o caminho feliz, uma entrada inválida e uma tentativa sem autorização quando o caso exigir.
 - Não dependa da ordem entre testes; quando o banco for compartilhado, atualize a fixture e a estratégia de isolamento.
 - Não use sleeps arbitrários para esconder race conditions; aguarde uma condição observável.

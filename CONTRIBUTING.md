@@ -4,15 +4,17 @@ Este documento define o fluxo mínimo para evoluir o projeto sem perder decisõe
 
 ## Antes de começar
 
-1. Leia o [README.md](README.md) e a documentação relacionada à área alterada.
-2. Identifique se a mudança toca domínio, API, banco, autenticação, interface, testes ou pipeline.
-3. Defina como a mudança será validada e se exige migration, configuração ou rollback.
+1. Leia o [README.md](README.md), o [AGENTS.md](AGENTS.md) e a documentação relacionada à área alterada.
+2. Se o harness suportar Superpowers, carregue a skill adequada; consulte [docs/SUPERPOWERS.md](docs/SUPERPOWERS.md).
+3. Identifique se a mudança toca domínio, API, banco, autenticação, interface, testes ou pipeline.
+4. Defina como a mudança será validada e se exige migration, configuração ou rollback.
 
 ## Definition of done
 
 Uma alteração está pronta para revisão quando:
 
 - [ ] o código segue a separação Domain/Application/Infrastructure/Web;
+- [ ] o fluxo de brainstorming/plano/TDD/verificação foi usado ou a limitação foi registrada;
 - [ ] regras de negócio têm testes unitários;
 - [ ] endpoints e integrações relevantes têm testes de integração;
 - [ ] validações e autorização foram revisadas;
