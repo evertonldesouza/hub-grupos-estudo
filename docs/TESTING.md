@@ -19,7 +19,7 @@ Localizados em `tests/HubGruposEstudo.UnitTests/Services`:
 
 Localizados em `tests/HubGruposEstudo.UnitTests/Integration`:
 
-- `ApiIntegrationTests` sobe a API com `WebApplicationFactory` e valida health, cadastro, login, perfil autenticado e proteção do endpoint de notificações;
+- `ApiIntegrationTests` sobe a API com `WebApplicationFactory` e valida health, liveness/readiness, correlation ID, cadastro, login, perfil autenticado e proteção do endpoint de notificações;
 - `PostgresIntegrationTests` aplica migrations e verifica conexão e acesso às tabelas;
 - o ambiente `Testing` usa PostgreSQL, não um banco falso, para detectar incompatibilidades de provider e schema;
 - os testes são serializados porque compartilham o mesmo banco descartável.
@@ -68,11 +68,13 @@ docker compose down
 
 - Nomeie o teste descrevendo comportamento, por exemplo `LoginAsync_DeveRecusarSenhaInvalida`.
 - Use Arrange, Act e Assert, mantendo cada teste focado em uma regra.
+- No ciclo TDD, observe primeiro o teste falhar, implemente o mínimo para fazê-lo passar e só então refatore.
 - Cubra pelo menos o caminho feliz, uma entrada inválida e uma tentativa sem autorização quando o caso exigir.
 - Não dependa da ordem entre testes; quando o banco for compartilhado, atualize a fixture e a estratégia de isolamento.
 - Não use sleeps arbitrários para esconder race conditions; aguarde uma condição observável.
 - Gere emails e identificadores únicos nos testes de integração.
 - Não grave tokens, senhas ou connection strings em mensagens de falha.
+- Ao alterar health checks, middleware ou rate limiting, cubra o contrato HTTP e os casos de rejeição sem expor detalhes internos.
 - Ao alterar uma migration, mantenha um teste de aplicação de migrations no PostgreSQL.
 
 ## Cobertura
